@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	reporter
+#open	2026-03-31-09-53-39
+#fields	ts	level	message	location
+#types	time	enum	string	string
+1774950819.980419	Reporter::INFO	received termination signal	<params>, line 1
+1774950819.980419	Reporter::INFO	259 packets received on interface eth0, 0 (0.00%) dropped, 0 (0.00%) not processed	<params>, line 1
+#close	2026-03-31-09-53-39

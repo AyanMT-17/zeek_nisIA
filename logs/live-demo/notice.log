@@ -1,0 +1,14 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	notice
+#open	2026-03-31-09-52-18
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	fuid	file_mime_type	file_desc	proto	note	msg	sub	src	dst	p	n	peer_descr	actions	email_dest	suppress_for	remote_location.country_code	remote_location.region	remote_location.city	remote_location.latitude	remote_location.longitude
+#types	time	string	addr	port	addr	port	string	string	string	enum	enum	string	string	addr	addr	port	count	string	set[enum]	set[string]	interval	string	string	string	double	double
+1774950738.710554	-	-	-	-	-	-	-	-	-	ZeekMonitoringLab::Suspicious_DNS_Query	Long DNS query observed from 172.17.0.2: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.example.com	-	172.17.0.2	-	-	-	-	Notice::ACTION_LOG	(empty)	3600.000000	-	-	-	-	-
+1774950738.710554	-	-	-	-	-	-	-	-	-	ZeekMonitoringLab::Suspicious_DNS_Query	Encoded-looking DNS label observed from 172.17.0.2: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.example.com	-	172.17.0.2	-	-	-	-	Notice::ACTION_LOG	(empty)	3600.000000	-	-	-	-	-
+1774950747.621475	-	-	-	-	-	-	-	-	-	ZeekMonitoringLab::NXDOMAIN_Burst	172.17.0.2 generated 8 NXDOMAIN responses within 5.0 mins	-	172.17.0.2	-	-	-	-	Notice::ACTION_LOG	(empty)	3600.000000	-	-	-	-	-
+1774950811.170619	-	-	-	-	-	-	-	-	-	ZeekMonitoringLab::Rejected_Connection_Burst	172.17.0.2 triggered 10 rejected connections within 5.0 mins	-	172.17.0.2	192.168.65.254	-	-	-	Notice::ACTION_LOG	(empty)	3600.000000	-	-	-	-	-
+1774950811.172814	-	-	-	-	-	-	-	-	-	ZeekMonitoringLab::Port_Scan_Detected	172.17.0.2 contacted 15 unique destination ports within 5.0 mins	-	172.17.0.2	192.168.65.254	-	-	-	Notice::ACTION_LOG	(empty)	3600.000000	-	-	-	-	-
+#close	2026-03-31-09-53-39
